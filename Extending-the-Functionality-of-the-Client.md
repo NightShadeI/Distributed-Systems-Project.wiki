@@ -21,6 +21,7 @@ class {{state}}State(state.State):
   ```
 6. You can now add your new, custom code to `client.py` to alter it's state!  
 
+### 
 ### Adding a New Strategy
 1. Create a new Python file in /strategies, naming it {{strategy}}.py, where {{strategy}} is the name of your strategy.
 2. Modify the `/strategies/__init__.py` file, adding `from strategies import {{strategy}}`
