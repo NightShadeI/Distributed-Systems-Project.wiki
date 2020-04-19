@@ -37,3 +37,5 @@ It is within this `calculate_(self)` method that you should write the logic for 
 
 4. You now need to modify your Client to integrate your new strategy.
    * To replace the default server strategy (BiggestServer), modify `client.py` (contained within /src), replacing `self.serverStrategy = biggestserver.BiggestServer()` with `self.serverStrategy = {{strategy}}.{{strategy}}Strategy()` within the `__init__(self)` method.
+   * Otherwise, define a new strategy variable within the `__init__(self)` which can then be used by the Client.
+5. You can now add your new, custom code to `client.py` to make it use a new strategy!  
