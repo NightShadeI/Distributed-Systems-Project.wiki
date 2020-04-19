@@ -1,1 +1,12 @@
-## # Running the Simulator
+## Running the Simulator
+There are 2 steps to running the simulator: starting the server, and then running the client.
+
+### Starting the Server
+Ensure you are in the /simulator directory, and run the following command in a terminal window:
+`./ds-server -c <config-file>.xml -v all`, where <config-file> is replaced by the path to your config file (examples of which can be found in /simulator/configs).
+
+### Running the Client
+Once you have started the server, you now need to run your client. Ensure you are in the /src directory, and, in a separate terminal window, run the following command:
+`python client.py`
+
+If successful, your resource-efficient job scheduler should now run!
