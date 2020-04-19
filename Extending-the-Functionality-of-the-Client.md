@@ -2,7 +2,7 @@ The simulator has been implemented using the strategy and state design patterns 
 
 ### Adding a New State
 1. Create a new Python file in /states, naming in {{state}}.py, where {{state}} is the name of your state.
-2. Modify the `/states/\_\_init\_\_.py` file, adding `from states import {{state}}`
+2. Modify the `/states/__init__.py` file, adding `from states import {{state}}`
 3. Set up your new state by adding the following code to your {{state}}.py file:
 ```
 from states import state
@@ -15,8 +15,7 @@ class {{state}}State(state.State):
 4. You can now override the methods contained within /states/state.py with functionality specific to your new state. Define the method(s) you wish to override within your class. Any methods not overridden will have the default implementation of raising the exception "Not implemented".
 5. You now need to modify your Client to integrate your new state. Modify `client.py` (contained within /src), adding the following code:  
 * `self.{{state}}State = {{state}}.{{state}}State(self)` within `__init__(self)` method
-*
-```
+* ```
 def get{{state}}State(self):
         return self.{{state}}State
 ```
