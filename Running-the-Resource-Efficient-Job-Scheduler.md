@@ -1,4 +1,3 @@
-## Running the Simulator
 There are 2 steps to running the simulator: starting the server, and then running the client.
 
 ### Starting the Server
