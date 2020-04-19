@@ -1,7 +1,7 @@
 The simulator has been implemented using the strategy and state design patterns - as a result, it is easy for users to add a new state or strategy to the Client.
 
 ### Adding a New State
-1. Create a new Python file in /states, naming in {{state}}.py, where {{state}} is the name of your state.
+1. Create a new Python file in /states, naming it {{state}}.py, where {{state}} is the name of your state.
 2. Modify the `/states/__init__.py` file, adding `from states import {{state}}`
 3. Set up your new state by adding the following code to your {{state}}.py file:
 ```
@@ -19,4 +19,6 @@ class {{state}}State(state.State):
   def get{{state}}State(self):
       return self.{{state}}State
   ```
-6. You can now add your new, custom code to `client.py` to alter it's state!
+6. You can now add your new, custom code to `client.py` to alter it's state!  
+  
+## Adding a New Strategy
