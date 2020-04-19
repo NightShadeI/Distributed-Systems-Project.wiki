@@ -15,8 +15,5 @@ class {{state}}State(state.State):
 4. You can now override the methods contained within /states/state.py with functionality specific to your new state. Define the method(s) you wish to override within your class. Any methods not overridden will have the default implementation of raising the exception "Not implemented".
 5. You now need to modify your Client to integrate your new state. Modify `client.py` (contained within /src), adding the following code:  
 * `self.{{state}}State = {{state}}.{{state}}State(self)` within `__init__(self)` method
-* ```
-def get{{state}}State(self):
-        return self.{{state}}State
-```
+* ``` def get{{state}}State(self): return self.{{state}}State ```
 6. You can now add your new, custom code to `client.py` to alter it's state!
