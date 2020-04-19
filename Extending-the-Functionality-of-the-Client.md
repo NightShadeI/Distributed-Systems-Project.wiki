@@ -21,4 +21,4 @@ class {{state}}State(state.State):
   ```
 6. You can now add your new, custom code to `client.py` to alter it's state!  
 <br/>  
-## Adding a New Strategy
+### Adding a New Strategy
