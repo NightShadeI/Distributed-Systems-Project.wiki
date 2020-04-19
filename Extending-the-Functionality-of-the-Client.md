@@ -2,7 +2,7 @@ The simulator has been implemented using the strategy and state design patterns 
 
 ### Adding a New State
 1. Create a new Python file in /states, naming in {{state}}.py, where {{state}} is the name of your state.
-2. Modify the /states/__init__.py file, adding `from states import {{state}}`
+2. Modify the /states/\\__init\\__.py file, adding `from states import {{state}}`
 3. Set up your new state by adding the following code to your {{state}}.py file:
 ```
 from states import state
