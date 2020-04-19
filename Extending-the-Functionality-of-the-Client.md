@@ -35,4 +35,5 @@ class {{strategy}}Strategy(strategy.Strategy):
 ```
 It is within this `calculate_(self)` method that you should write the logic for your strategy.  
 
-4. You now need to modify your Client to integrate your new strategy. To replace the default server strategy (BiggestServer), modify `client.py` (contained within /src), replacing `self.serverStrategy = biggestserver.BiggestServer()` with `self.serverStrategy = {{strategy}}.{{strategy}}Strategy()` within the `__init__(self)` method.
+4. You now need to modify your Client to integrate your new strategy.
+   * To replace the default server strategy (BiggestServer), modify `client.py` (contained within /src), replacing `self.serverStrategy = biggestserver.BiggestServer()` with `self.serverStrategy = {{strategy}}.{{strategy}}Strategy()` within the `__init__(self)` method.
