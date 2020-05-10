@@ -3,6 +3,7 @@ There are 2 steps to running the simulator: starting the server, and then runnin
 ### Starting the Server
 Ensure you are in the /simulator directory, and run the following command in a terminal window:
 `./ds-server -c {{config-file}} -v all`, where {{config-file}} is replaced by the path to your config file (examples of which can be found in /simulator/configs).
+
 Example usage: `./ds-server -c configs/ds-config1.xml -v all`
 
 ### Running the Client
