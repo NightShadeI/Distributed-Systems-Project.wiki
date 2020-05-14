@@ -19,4 +19,4 @@ Within the /simulator directory you can compare baseline algorithms (first-fit, 
 Simply run the bash script `run-comparison-test.sh {{algorithm}}` where {{algorithm}} is replaced by your choice of algorithm: ff, bf, wf.
 
 Example usage:
-`./run-comparison-test.sh bf` -> This runs the baseline algorithms in `simulator/ds-client` and `src/client.py` and compares the output.
+`./run-comparison-test.sh bf` -> This runs the baseline algorithm `bf` = best-fit in `simulator/ds-client` and `src/client.py` and compares the output.
