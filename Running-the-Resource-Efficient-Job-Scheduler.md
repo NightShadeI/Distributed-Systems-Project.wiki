@@ -14,7 +14,9 @@ If successful, your resource-efficient job scheduler should now run!
 
 
 ### Comparing Baseline Algorithms
-Once in /simulator directory you can compare baseline algorithms (best-fit, first-fit, worst-fit) implemented by MQ Uni's simulator: `ds-client` and our baseline implementations within our client simulator: `/src/client.py`
-Simply run the bash script `run-comparison-test.sh {{algorithm}}` with your choice of algorithm: ff, bf, wf.
+Once in /simulator directory you can compare baseline algorithms (first-fit, best-fit, worst-fit) implemented by MQ Uni's simulator: `ds-client` and our baseline implementations within our client simulator: `/src/client.py`
+
+Simply run the bash script `run-comparison-test.sh {{algorithm}}` where {{algorithm}} is replaced by your choice of algorithm: ff, bf, wf.
+
 Example usage:
 `./run-comparison-test.sh bf` -> This runs the baseline algorithms in `simulator/ds-client` and `src/client.py` and compares the output.
