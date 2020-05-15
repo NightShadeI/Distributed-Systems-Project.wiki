@@ -40,4 +40,5 @@ It is within this `calculate(self)` method that you should write the logic for y
    * ```
     elif args.a == <ABBREVIATION>:
         self.serverStrategy = {{strategy}}.{{strategy}}()
+    ```
 5. You can now add your new, custom code to `client.py` to make it use a new strategy!  
