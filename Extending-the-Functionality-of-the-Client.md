@@ -31,11 +31,13 @@ from strategies import strategy
 
 class {{strategy}}Strategy(strategy.Strategy):
 
-	def calculate_(self):
+	def calculate(self):
 ```
-It is within this `calculate_(self)` method that you should write the logic for your strategy.  
+It is within this `calculate(self)` method that you should write the logic for your strategy.  
 
 4. You now need to modify your Client to integrate your new strategy.
-   * To replace the default server strategy (BiggestServer), modify `client.py` (contained within /src), replacing `self.serverStrategy = biggestserver.BiggestServer()` with `self.serverStrategy = {{strategy}}.{{strategy}}Strategy()` within the `__init__(self)` method.
-   * Otherwise, define a new strategy variable within the `__init__(self)` which can then be used by the Client.
+   * add to the checkArgs function a check for the abbreviation for the strategy you wish to use and set 
+* ```
+  elif args.a == <ABBREVIATION>:
+      self.serverStrategy = {{strategy}}.{{strategy}}()
 5. You can now add your new, custom code to `client.py` to make it use a new strategy!  
