@@ -37,7 +37,7 @@ It is within this `calculate(self)` method that you should write the logic for y
 
 4. You now need to modify your Client to integrate your new strategy.
    * add to the checkArgs function a check for the abbreviation for the strategy you wish to use and set 
-* ```
-  elif args.a == <ABBREVIATION>:
-      self.serverStrategy = {{strategy}}.{{strategy}}()
+   * ```
+    elif args.a == <ABBREVIATION>:
+        self.serverStrategy = {{strategy}}.{{strategy}}()
 5. You can now add your new, custom code to `client.py` to make it use a new strategy!  
